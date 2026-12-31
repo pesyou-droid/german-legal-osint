@@ -1,0 +1,30 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Education & Research",
+    "defaultPrompt": "查找德国法律或判例，核验法条与案号并尽量提供官方原文链接。",
+    "developerName": "pesyou-droid",
+    "displayName": "German Legal OSINT · 德国法律情报",
+    "longDescription": "Independent open-source legal research toolkit connecting to Open Legal Data's public MCP server. Includes a bilingual research skill, read-only Python CLI, official German/EU sources and citation verification guidance. Unaffiliated with Open Legal Data or any employer. No database or credentials included. See the repository README and NOTICE for usage, limits, and third-party licences. 中文说明：德国及欧盟法条、判例及合规研究，优先使用免费公开官方信息并核验原文。",
+    "shortDescription": "Independent German legal research and citation verification"
+  },
+  "name": "german-legal-osint",
+  "version": "0.1.0",
+  "description": "Independent German and EU legal OSINT skills, read-only MCP connection and CLI for AI agents.",
+  "author": {
+    "name": "pesyou-droid"
+  },
+  "keywords": [
+    "legal",
+    "osint",
+    "germany",
+    "european-union",
+    "mcp",
+    "agent-skills"
+  ],
+  "homepage": "https://github.com/pesyou-droid/german-legal-osint",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "open-legal-data": {
+      "type": "streamable-http",
+      "url": "https://de.openlegaldata.io/mcp",
+      "headers": {},
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "read"
+            ],
+            "defaultScopes": [
+              "read"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+
